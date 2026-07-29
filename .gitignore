@@ -1,0 +1,40 @@
+# Local build outputs
+build/
+**/build/
+*.apk
+*.aab
+*.apks
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+coverage/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Android signing and private Firebase files
+mobile_app/android/key.properties
+mobile_app/android/keystore/
+mobile_app/android/app/google-services.json
+config.php
+
+# Generated or local release artifacts
+2.apk
+LandBrokerMS.apk
+*.docx
+
+# Temporary render/output folders
+tmp_render/
+docx_render_mvp/
+outputs/
+work/
